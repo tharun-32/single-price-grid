@@ -1,0 +1,146 @@
+:root{
+    --darkbackground:hsl(179, 62%, 43%);
+    --background:hsl(176,62%,41%);
+    --button: hsl(71, 73%, 54%);
+    --secondaybg: hsl(204, 43%, 93%);
+    --primarycolor: hsl(218, 22%, 67%);
+}
+*{
+    padding:0;
+    margin: 0;
+    font-family: "Karla", sans-serif;
+    font-optical-sizing: auto;
+}
+html{
+    background-color: var(--secondaybg);
+}
+body{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+main{
+    display: grid;
+    grid-template-columns: repeat(2,325px);
+    grid-template-rows: 225px,250px;
+}
+.community{
+    background-color: white;
+    grid-column-start: 1;
+    grid-column-end: 3 ;
+    padding: 40px;
+    border-radius: 10px 10px 0 0;
+}
+.community h2{
+    color: var(--background);
+    padding-bottom: 25px;
+}
+.community b{
+    color: var(--button);
+}
+.community p{
+    color: var(--primarycolor);
+    line-height: 27px;
+    padding: 8px 0 0 0;
+}
+.subscription{
+    background-color: var(--background);
+    grid-column-start: 1;
+    grid-column-end: 2 ;  
+    padding: 40px;
+    border-radius: 0 0 0 10px;
+}
+.subscription h3{
+    color: white;
+}
+.amount{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    padding: 15px 0 5px 0;
+    
+}
+.amount b{
+    color: white;
+    font-size: 30px;
+}
+.amount span{
+    color: var(--secondaybg);
+}
+.subscription p{
+    color: var(--secondaybg)
+}
+button{
+    background-color: var(--button);
+    color: wheat;
+    display: block;
+    width: 100%;
+    padding:10px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 7px;
+    border:0;
+    margin-top: 30px;
+
+}
+.why{
+    background-color: var(--darkbackground);
+    grid-column-start: 2;
+    grid-column-end: 3 ;
+    padding: 40px;
+    border-radius: 0 0 10px 0;
+}
+.why h3{
+    color: white;
+    padding-bottom: 10px;
+}
+.why p{
+    color: var(--secondaybg);
+    font-size: 13px;
+    line-height: 21px;
+}
+@media (max-width:375px){
+    body{
+        margin: 60px 20px;
+    }
+    main{
+        grid-template-columns: 300px;
+        grid-template-rows: 250px 225px 225px;
+    }
+    .community{
+        grid-column-start: 1;
+        grid-column-end: 2;
+        border-radius: 10px 10px 0 0 ;
+        padding: 20px;
+    }
+    .community h2{
+        padding-bottom: 10px;
+    }
+    .community p{
+        font-size: 17px;
+        line-height: 20px;
+    }
+    .subscription{
+        grid-column-start: 1;
+        grid-column-end: 2;
+        border-radius: 0;
+        padding: 20px;
+    }
+    .why{
+        grid-column-start: 1;
+        grid-column-end: 2;
+        border-radius: 0 0 10px 10px;
+        padding: 20px;
+    }
+}
+
+
+
+
+
+
+
+.attribution { font-size: 11px; text-align: center; }
+.attribution a { color: hsl(228, 45%, 44%); }
